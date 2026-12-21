@@ -1,0 +1,89 @@
+% Research proposal: Inferring preferred foot from football match event data
+% Revision 3, 2 December 2026 -- narrative restructured for Pascal Bauer
+%
+% Citations: IEEE numbered style, references ordered by first citation
+% (ieeetr.bst with the cite package; both standard on Overleaf).
+%
+% Bibliography: footedness_references.bib is the Zotero export with three
+% changes, made only in this revision's copy. All keys are unchanged.
+%   1. stockel_laterality_2016: @article -> @incollection (book chapter;
+%      booktitle, editors, publisher, chapter added; checked against the
+%      chapter PDF and Crossref).
+%   2. morganti_footedness_2026: added (absent from the Zotero export;
+%      checked against the article PDF and Crossref).
+%   3. carey_bi-pedal_2009: author initials spaced ("D. P." not "D.P.")
+%      so BibTeX prints them correctly; names checked against the PDF.
+%
+% Source note: marcori_how_2022 is cited from its abstract only (full text
+% not available); see the revision notes.
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{cite}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries Inferring Preferred Foot from Football Match Event Data}\\[0.5em]
+  Abdelrahman H. M. Abdelsamad\\
+  Chair of Sports Analytics, Saarland University\\
+  December 2026
+\end{center}
+
+Footedness is a recurring variable in football research, related to selection and playing position in international teams~\cite{morganti_footedness_2026}
+and to foot selection when shooting from different pitch
+zones~\cite{marcori_how_2022}. When the executing foot of each action is
+annotated, preference can be derived from observed foot
+use~\cite{carey_bi-pedal_2009}. Otherwise, researchers depend on external
+labels such as Transfermarkt's, which are expert ratings with undisclosed
+criteria~\cite{stockel_laterality_2016} that cannot be checked against the
+recorded play. Whether events without foot annotations carry information about
+recorded preferred foot therefore determines whether such data can inform, or
+check, this label.
+
+The reviewed evidence addresses three distinct questions. On observed foot
+use, professionals coded touch by touch showed a strong preferred-foot bias
+across action types~\cite{carey_bi-pedal_2009}; in elite shooting, the
+preferred foot was favoured, yet shots from the left side were more often
+taken with the right foot and vice versa~\cite{marcori_how_2022}. Preference
+and location thus both shape the executing foot, but these studies observed
+that foot directly. On position, left-footed players were over-represented
+among defenders, with weak to moderate effects and a right-footed majority in
+every position~\cite{morganti_footedness_2026}; a group-level association does
+not show how well an individual's label can be predicted. On spatial features,
+pass-origin distributions alone identified La Liga teams far above
+chance~\cite{brooks_using_2016}: coarse location summaries capture stable
+differences in play, although for teams seen in training rather than unseen
+players.
+
+Within this literature, it remains untested whether the spatial pattern of a
+player's actions predicts the recorded preferred foot when the executing foot
+is unavailable. We will compare, on players unseen in training, (a)~the class
+prior, (b)~position including side where recorded, and (c)~the same position
+plus a few pass origin, destination and direction features. The recorded label
+is a reference rating, not a measure of foot skill, and serves only as the
+target; it, executing-foot annotations and their derivatives never enter the
+predictors. The data provider is provisional. Log loss and Brier score will
+complement accuracy, which the class prior already makes high when most
+players are right-footed. A clear gain from (b) to (c) would indicate that
+event data can help estimate or audit footedness labels; a small gain would
+indicate limited added value for the tested features, models and data. We
+therefore ask: \emph{To what extent do spatial match-event features improve
+prediction of a player's recorded preferred foot beyond playing position when
+executing-foot annotations are unavailable?}
+
+{\small
+\bibliographystyle{ieeetr}
+\bibliography{footedness_references}
+}
+
+\end{document}

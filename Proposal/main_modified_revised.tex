@@ -1,0 +1,97 @@
+% Research proposal: Inferring preferred foot from football match event data
+% Revision of main_modified.tex, 3 December 2026 -- for discussion with Pascal Bauer
+%
+% Citations: IEEE numbered style, references ordered by first citation
+% (ieeetr.bst with the cite package; both standard on Overleaf).
+% Bibliography: footedness_references.bib from the Proposal folder (Zotero
+% export), used unchanged; all citation keys preserved.
+%
+% Sources checked against full texts in Literature/Full_Text:
+%   carey_bi-pedal_2009     PDF pp. 7-9   (majority-of-touches label; Table 1)
+%   morganti_footedness_2026 PDF pp. 3-4, 6 (labels, position association, Table 3)
+%   marcori_how_2022        PDF pp. 3-5   (Wyscout open data, n = 607, zone/distance)
+%   decroos_player_2020     PDF pp. 2-6, 14 (player vectors; retrieval of 741 players)
+%
+% Not cited because no BibTeX entry exists in the Zotero export:
+%   Carter (StatsBomb conference report, 2024): descriptive differences between
+%   left- and right-footed players in event metrics. Candidate sentence for the
+%   second paragraph once an entry is added (replace <key>):
+%   % Carter's conference report likewise compared event metrics between left-
+%   % and right-footed players in left-sided positions, using footedness derived
+%   % from foot-tagged events~\cite{<key>}.
+%   Packheiser et al. (2020) meta-analysis: not needed for the argument.
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{cite}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries Inferring Preferred Foot from Football Match Event Data}\\[0.5em]
+  Abdelrahman H. M. Abdelsamad\\
+  Chair of Sports Analytics, Saarland University\\
+  December 2026
+\end{center}
+
+Most football players favour one foot: when the foot used for every touch was
+coded in professional matches, players could be classified by the foot used
+for most of their actions~\cite{carey_bi-pedal_2009}. If foot preference is
+reflected in where players act, a player's aggregated on-ball behaviour may
+carry information about it even when the executing foot is not recorded.
+Testing this would show how much of a recorded preference is visible in a player's
+spatial pattern of play beyond position and side. A secondary, practical
+implication is estimating preferred foot where no external label exists.
+Because recorded labels are themselves external ratings, agreement with them
+would show that events carry information about the label, not that the label
+is correct.
+
+Existing evidence relates foot use, location and position, mostly through
+descriptive comparisons in which the executing foot is observed. In 607
+players from open Wyscout data, the share of shots taken with the preferred
+foot varied with distance from goal and pitch zone, but these group
+differences were not used to predict individual
+players~\cite{marcori_how_2022}. Footedness is associated with position only
+weakly to moderately, and right-footed players formed the majority of every
+positional group~\cite{morganti_footedness_2026}; such an association does not
+show how well position identifies an individual's label. At player level,
+summaries of where each player passes, dribbles, crosses and shoots identified
+38\% of 741 players from their next-season data at the first
+attempt~\cite{decroos_player_2020}. These summaries capture individual playing
+style, but they were not used to predict preferred foot, and the test players
+had appeared in training.
+
+It therefore remains open whether aggregated spatial event features predict
+the recorded preferred foot of unseen players beyond position and side. We
+will predict one binary label per player, left- or right-footed, excluding
+players labelled ``both''. Labels serve only as training and evaluation
+targets; neither they nor executing-foot annotations, nor features derived
+from either, will enter the predictors. On the same held-out players, none of
+whom appear in training, we will compare (i)~a naive baseline using the
+training players' class frequencies, (ii)~a model using playing position,
+including side where recorded, and (iii)~the same model family with aggregated
+pass origins, destinations and directions added. Log loss will be the primary
+metric, with Brier score and accuracy as secondary metrics. A small gain from
+(ii) to (iii) would indicate limited added value for these features and data,
+not an absence of footedness information in event data.
+
+\textbf{Research question.} \emph{To what extent do aggregated spatial
+match-event features improve prediction of a player's recorded preferred foot,
+left or right, beyond playing position and side when executing-foot annotations
+are unavailable?}
+
+{\small
+\bibliographystyle{ieeetr}
+\bibliography{footedness_references}
+}
+
+\end{document}

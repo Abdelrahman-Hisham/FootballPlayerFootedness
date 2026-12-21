@@ -1,0 +1,30 @@
+# Portable dependency specification for the footedness study.
+#
+# Purpose: recreate a compatible environment on another machine or OS.
+# It lists only the packages the project uses directly, with compatible
+# version bounds. The solver chooses builds and transitive dependencies,
+# so a recreated environment is compatible but not byte-identical.
+#
+# The environment actually used for this project is the existing conda
+# environment "Python3_11" (decision ENG-01). Its exact, resolved state is
+# recorded separately in:
+#   env/conda-explicit-win64.txt  (conda packages, exact builds and URLs; Windows only)
+#   env/pip-freeze.txt            (packages installed with pip, e.g. pytest)
+#
+# Recreate:  conda env create -f environment.yml
+name: footedness
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.4
+  - pandas=3.0
+  - scipy=1.17
+  - scikit-learn=1.9
+  - matplotlib-base=3.10
+  - seaborn=0.13
+  - ipykernel=7.2
+  - pip
+  - pip:
+      - pytest==9.0.3
