@@ -5,7 +5,7 @@
 | Version | 1.1, aligned with Study Design v1.3 (final corrections, 21 December 2026) |
 | Governing design | `Study Design/Footedness_Study_Design_v1.3.md` (sections cited as §n) |
 | Decision record | `docs/decision_log.md` |
-| Status | 0.0 and 0.1 authorised; 0.2 onwards require separate approval |
+| Status | 0.0 done (2026-12-21); 0.1 executed 2026-12-22, candidate partition awaiting review and freeze; 0.2 onwards require separate approval |
 
 ## 1. Purpose and boundaries
 
@@ -64,6 +64,9 @@ use period-C target information.
 
 The architecture is functions only. One small class is allowed where it must hold state; it
 is explained when introduced. Python runs in the existing `Python3_11` environment.
+*As implemented in 0.1 (ENG-06, ENG-07):* `EventIdRegistry` (stateful, in `integrity.py`) and
+the immutable record `MatchSchedule` (frozen dataclass, in `schedule.py`); orchestration in
+`scripts/run_phase0_1.py`. Details: `docs/software_design.md`.
 
 ```
 src/footedness/
@@ -81,10 +84,12 @@ reports/         one Markdown report per step; final feasibility report
 data/interim/    regenerable derived tables (development and locked test partitions)
 ```
 
-**Why the runners are scripts.** Notebooks can only be executed headlessly with
-`jupyter`/`nbconvert`, which are not installed, and nothing is installed without approval.
-Each step therefore has a non-interactive script runner that can be re-executed. Notebooks
-are optional and are for exploring the outputs.
+**Why the runners are scripts.** A plain script runs headlessly, in a fixed order, with no hidden
+kernel state, so every step can be re-executed identically. Notebooks are optional and are for
+exploring the outputs. *Correction 2026-12-22:* the earlier statement that `nbconvert` is not
+installed was wrong. The exact snapshot (`env/pip-freeze.txt`) lists `nbconvert 7.16.4` and
+`nbclient 0.11.0` in `Python3_11`. Headless notebook execution has not been tested, and the
+script-runner decision does not depend on it.
 
 **Dependencies.** Phase 0.1 uses the standard library and the existing `pytest`. Parquet
 storage in 0.2 is likely to need `pyarrow`. The exact package and version will be submitted
@@ -137,7 +142,8 @@ type), and **no foot or outcome field is read**.
   - documentation of the Ligue 1 gaps.
 - [E] **Calendar audit** (per league):
   - matchweek versus chronological order;
-  - rescheduled fixtures;
+  - fixtures played more than 7 days from their matchweek reference date (potentially
+    rescheduled);
   - matchweek–date inversions;
   - boundary violations under a matchweek split (1–19 / 20–28 / 29–38);
   - differences between leagues in calendar structure.
@@ -163,7 +169,7 @@ type), and **no foot or outcome field is read**.
 - **Hands-on exercise (researcher):** implement `select_cutoff_dates` in `schedule.py`
   against tests provided in advance.
 - **Predictions before the real-data results are shown:** duplicate UUIDs, index
-  continuity, matchweek–date inversions, rescheduled fixtures, the dates $d_1$ and $d_2$,
+  continuity, matchweek–date inversions, potentially rescheduled fixtures, the dates $d_1$ and $d_2$,
   and the realised shares.
 
 ### 0.2 Extraction and feature availability audit (A and B for all target-dependent content)
@@ -277,6 +283,6 @@ type), and **no foot or outcome field is read**.
 - Cross-checks against facts from the initial read-only inspection:
   - 1,551 files of each type (1,517 in the cohort);
   - 377 Ligue 1 matches and three missing fixtures;
-  - two matches without a metadata block.
+  - two matches with an empty metadata block (version and fidelity fields absent).
 - Manifest hashes are spot-checked by recomputation.
 - Each Phase 0 output states which partition it was computed from.

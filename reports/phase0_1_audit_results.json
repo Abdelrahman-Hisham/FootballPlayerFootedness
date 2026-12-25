@@ -1,0 +1,1716 @@
+{
+  "generated_utc": "2026-12-22T20:41:17+00:00",
+  "python": "3.11.15",
+  "git": {
+    "commit": "3a35675",
+    "uncommitted_changes": true
+  },
+  "parameters": {
+    "reschedule_tolerance_days": 7,
+    "matchweek_split_last_weeks": [
+      19,
+      28
+    ],
+    "cumulative_targets": [
+      0.5,
+      0.75
+    ]
+  },
+  "manifest": {
+    "n_files": 3107,
+    "total_bytes": 4701303286,
+    "files_by_folder": {
+      "events": 1551,
+      "lineups": 1551,
+      "matches": 5
+    },
+    "modified_utc_min": "2026-12-16T13:25:41+00:00",
+    "modified_utc_max": "2026-12-16T13:41:30+00:00"
+  },
+  "metadata": {
+    "n_records": 1551,
+    "duplicate_match_ids": {},
+    "data_version": {
+      "1.1.0": 1549,
+      "null": 2
+    },
+    "shot_fidelity_version": {
+      "2": 1549,
+      "null": 2
+    },
+    "xy_fidelity_version": {
+      "2": 1549,
+      "null": 2
+    },
+    "match_status": {
+      "available": 1551
+    },
+    "last_updated_min": "2020-07-29T05:00",
+    "last_updated_max": "2026-05-12T22:46:54.722768",
+    "missing_metadata_blocks": [
+      {
+        "match_id": 3878540,
+        "competition": "Serie A",
+        "match_date": "2015-08-22"
+      },
+      {
+        "match_id": 3900563,
+        "competition": "Ligue 1",
+        "match_date": "2015-12-19"
+      }
+    ]
+  },
+  "file_correspondence": {
+    "metadata_without_events": [],
+    "metadata_without_lineups": [],
+    "events_without_metadata": [],
+    "lineups_without_metadata": []
+  },
+  "competitions": {
+    "Premier League": {
+      "n_matches": 380,
+      "n_teams": 20,
+      "duplicate_fixtures": [],
+      "matches_per_team_not_38": {},
+      "missing_fixtures": []
+    },
+    "La Liga": {
+      "n_matches": 380,
+      "n_teams": 20,
+      "duplicate_fixtures": [],
+      "matches_per_team_not_38": {},
+      "missing_fixtures": []
+    },
+    "Serie A": {
+      "n_matches": 380,
+      "n_teams": 20,
+      "duplicate_fixtures": [],
+      "matches_per_team_not_38": {},
+      "missing_fixtures": []
+    },
+    "Ligue 1": {
+      "n_matches": 377,
+      "n_teams": 20,
+      "duplicate_fixtures": [],
+      "matches_per_team_not_38": {
+        "Paris Saint-Germain": 37,
+        "Troyes": 37,
+        "Saint-\u00c9tienne": 37,
+        "Bordeaux": 37,
+        "Gaz\u00e9lec Ajaccio": 37,
+        "Bastia": 37
+      },
+      "missing_fixtures": [
+        "Troyes v Bordeaux",
+        "Saint-\u00c9tienne v Paris Saint-Germain",
+        "Bastia v Gaz\u00e9lec Ajaccio"
+      ]
+    },
+    "1. Bundesliga": {
+      "n_matches": 34,
+      "n_teams": 18,
+      "duplicate_fixtures": [],
+      "note": "excluded competition; round-robin check not applicable"
+    }
+  },
+  "events": {
+    "n_matches_audited": 1551,
+    "n_events_total": 5436699,
+    "n_ids_registered": 5436699,
+    "n_missing_or_invalid_ids": 0,
+    "cross_match_duplicate_ids": {},
+    "n_cross_match_duplicate_ids": 0,
+    "period_patterns": {
+      "(1, 2)": 1551
+    },
+    "matches_with_problems": {
+      "3825848": {
+        "match_id": 3825848,
+        "competition": "La Liga",
+        "match_date": "2015-09-23",
+        "match_week": 5,
+        "fixture": "Levante UD v Eibar",
+        "problems": [
+          "periods not non-decreasing in file order"
+        ]
+      }
+    },
+    "lineup_team_mismatches": []
+  },
+  "calendar": {
+    "Premier League": {
+      "first_date": "2015-08-08",
+      "last_date": "2016-05-17",
+      "n_match_dates": 99,
+      "matchweeks": [
+        1,
+        38
+      ],
+      "matches_per_matchweek_min_max": [
+        10,
+        10
+      ],
+      "longest_gap_between_match_dates_days": 13,
+      "longest_gap_from_to": [
+        "2016-03-20",
+        "2016-04-02"
+      ],
+      "n_matchweek_inversion_pairs": 443,
+      "n_matches_in_inversions": 102,
+      "rescheduled_fixtures": [
+        {
+          "match_id": 3754206,
+          "competition": "Premier League",
+          "match_date": "2016-04-19",
+          "match_week": 27,
+          "fixture": "Newcastle United v Manchester City",
+          "deviation_days": 52
+        },
+        {
+          "match_id": 3754294,
+          "competition": "Premier League",
+          "match_date": "2016-04-20",
+          "match_week": 27,
+          "fixture": "Liverpool v Everton",
+          "deviation_days": 53
+        },
+        {
+          "match_id": 3754086,
+          "competition": "Premier League",
+          "match_date": "2016-04-20",
+          "match_week": 30,
+          "fixture": "West Ham United v Watford",
+          "deviation_days": 37
+        },
+        {
+          "match_id": 3754310,
+          "competition": "Premier League",
+          "match_date": "2016-04-20",
+          "match_week": 30,
+          "fixture": "Manchester United v Crystal Palace",
+          "deviation_days": 37
+        },
+        {
+          "match_id": 3754284,
+          "competition": "Premier League",
+          "match_date": "2016-04-21",
+          "match_week": 30,
+          "fixture": "Arsenal v West Bromwich Albion",
+          "deviation_days": 38
+        },
+        {
+          "match_id": 3754055,
+          "competition": "Premier League",
+          "match_date": "2016-05-11",
+          "match_week": 30,
+          "fixture": "Liverpool v Chelsea",
+          "deviation_days": 58
+        },
+        {
+          "match_id": 3753989,
+          "competition": "Premier League",
+          "match_date": "2016-05-11",
+          "match_week": 30,
+          "fixture": "Sunderland v Everton",
+          "deviation_days": 58
+        },
+        {
+          "match_id": 3754048,
+          "competition": "Premier League",
+          "match_date": "2016-04-13",
+          "match_week": 35,
+          "fixture": "Crystal Palace v Everton",
+          "deviation_days": -10
+        },
+        {
+          "match_id": 3754134,
+          "competition": "Premier League",
+          "match_date": "2016-05-10",
+          "match_week": 35,
+          "fixture": "West Ham United v Manchester United",
+          "deviation_days": 17
+        },
+        {
+          "match_id": 3754207,
+          "competition": "Premier League",
+          "match_date": "2016-05-11",
+          "match_week": 35,
+          "fixture": "Norwich City v Watford",
+          "deviation_days": 18
+        }
+      ],
+      "matchweek_split_violations": [
+        {
+          "match_id": 3754061,
+          "competition": "Premier League",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "Chelsea v Stoke City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754151,
+          "competition": "Premier League",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "Swansea City v Norwich City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754164,
+          "competition": "Premier League",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "Southampton v Sunderland",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754177,
+          "competition": "Premier League",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "Newcastle United v AFC Bournemouth",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754249,
+          "competition": "Premier League",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "Manchester City v Aston Villa",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754277,
+          "competition": "Premier League",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "Everton v West Ham United",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754289,
+          "competition": "Premier League",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "Watford v Leicester City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754318,
+          "competition": "Premier League",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "Tottenham Hotspur v Arsenal",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754081,
+          "competition": "Premier League",
+          "match_date": "2016-03-06",
+          "match_week": 29,
+          "fixture": "West Bromwich Albion v Manchester United",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754220,
+          "competition": "Premier League",
+          "match_date": "2016-03-06",
+          "match_week": 29,
+          "fixture": "Crystal Palace v Liverpool",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3753988,
+          "competition": "Premier League",
+          "match_date": "2016-03-12",
+          "match_week": 30,
+          "fixture": "AFC Bournemouth v Swansea City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754196,
+          "competition": "Premier League",
+          "match_date": "2016-03-12",
+          "match_week": 30,
+          "fixture": "Stoke City v Southampton",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754313,
+          "competition": "Premier League",
+          "match_date": "2016-03-12",
+          "match_week": 30,
+          "fixture": "Norwich City v Manchester City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754053,
+          "competition": "Premier League",
+          "match_date": "2016-03-13",
+          "match_week": 30,
+          "fixture": "Aston Villa v Tottenham Hotspur",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754002,
+          "competition": "Premier League",
+          "match_date": "2016-03-14",
+          "match_week": 30,
+          "fixture": "Leicester City v Newcastle United",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754052,
+          "competition": "Premier League",
+          "match_date": "2016-03-19",
+          "match_week": 31,
+          "fixture": "West Bromwich Albion v Norwich City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3753973,
+          "competition": "Premier League",
+          "match_date": "2016-03-19",
+          "match_week": 31,
+          "fixture": "Chelsea v West Ham United",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3753977,
+          "competition": "Premier League",
+          "match_date": "2016-03-19",
+          "match_week": 31,
+          "fixture": "Watford v Stoke City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3753980,
+          "competition": "Premier League",
+          "match_date": "2016-03-19",
+          "match_week": 31,
+          "fixture": "Everton v Arsenal",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754181,
+          "competition": "Premier League",
+          "match_date": "2016-03-19",
+          "match_week": 31,
+          "fixture": "Crystal Palace v Leicester City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754224,
+          "competition": "Premier League",
+          "match_date": "2016-03-19",
+          "match_week": 31,
+          "fixture": "Swansea City v Aston Villa",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754043,
+          "competition": "Premier League",
+          "match_date": "2016-03-20",
+          "match_week": 31,
+          "fixture": "Tottenham Hotspur v AFC Bournemouth",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754064,
+          "competition": "Premier League",
+          "match_date": "2016-03-20",
+          "match_week": 31,
+          "fixture": "Southampton v Liverpool",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754100,
+          "competition": "Premier League",
+          "match_date": "2016-03-20",
+          "match_week": 31,
+          "fixture": "Newcastle United v Sunderland",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754124,
+          "competition": "Premier League",
+          "match_date": "2016-03-20",
+          "match_week": 31,
+          "fixture": "Manchester City v Manchester United",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754175,
+          "competition": "Premier League",
+          "match_date": "2016-04-02",
+          "match_week": 32,
+          "fixture": "Sunderland v West Bromwich Albion",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754075,
+          "competition": "Premier League",
+          "match_date": "2016-04-02",
+          "match_week": 32,
+          "fixture": "Aston Villa v Chelsea",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754087,
+          "competition": "Premier League",
+          "match_date": "2016-04-02",
+          "match_week": 32,
+          "fixture": "Liverpool v Tottenham Hotspur",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754118,
+          "competition": "Premier League",
+          "match_date": "2016-04-02",
+          "match_week": 32,
+          "fixture": "Arsenal v Watford",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754144,
+          "competition": "Premier League",
+          "match_date": "2016-04-02",
+          "match_week": 32,
+          "fixture": "AFC Bournemouth v Manchester City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754176,
+          "competition": "Premier League",
+          "match_date": "2016-04-02",
+          "match_week": 32,
+          "fixture": "West Ham United v Crystal Palace",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754243,
+          "competition": "Premier League",
+          "match_date": "2016-04-02",
+          "match_week": 32,
+          "fixture": "Norwich City v Newcastle United",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754272,
+          "competition": "Premier League",
+          "match_date": "2016-04-02",
+          "match_week": 32,
+          "fixture": "Stoke City v Swansea City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3753982,
+          "competition": "Premier League",
+          "match_date": "2016-04-03",
+          "match_week": 32,
+          "fixture": "Leicester City v Southampton",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754299,
+          "competition": "Premier League",
+          "match_date": "2016-04-03",
+          "match_week": 32,
+          "fixture": "Manchester United v Everton",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754016,
+          "competition": "Premier League",
+          "match_date": "2016-04-09",
+          "match_week": 33,
+          "fixture": "Southampton v Newcastle United",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754022,
+          "competition": "Premier League",
+          "match_date": "2016-04-09",
+          "match_week": 33,
+          "fixture": "Crystal Palace v Norwich City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754030,
+          "competition": "Premier League",
+          "match_date": "2016-04-09",
+          "match_week": 33,
+          "fixture": "Watford v Everton",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754035,
+          "competition": "Premier League",
+          "match_date": "2016-04-09",
+          "match_week": 33,
+          "fixture": "Manchester City v West Bromwich Albion",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754116,
+          "competition": "Premier League",
+          "match_date": "2016-04-09",
+          "match_week": 33,
+          "fixture": "Swansea City v Chelsea",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754241,
+          "competition": "Premier League",
+          "match_date": "2016-04-09",
+          "match_week": 33,
+          "fixture": "West Ham United v Arsenal",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754262,
+          "competition": "Premier League",
+          "match_date": "2016-04-09",
+          "match_week": 33,
+          "fixture": "Aston Villa v AFC Bournemouth",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3753986,
+          "competition": "Premier League",
+          "match_date": "2016-04-10",
+          "match_week": 33,
+          "fixture": "Liverpool v Stoke City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754152,
+          "competition": "Premier League",
+          "match_date": "2016-04-10",
+          "match_week": 33,
+          "fixture": "Sunderland v Leicester City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754209,
+          "competition": "Premier League",
+          "match_date": "2016-04-10",
+          "match_week": 33,
+          "fixture": "Tottenham Hotspur v Manchester United",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754048,
+          "competition": "Premier League",
+          "match_date": "2016-04-13",
+          "match_week": 35,
+          "fixture": "Crystal Palace v Everton",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754024,
+          "competition": "Premier League",
+          "match_date": "2016-04-16",
+          "match_week": 34,
+          "fixture": "Newcastle United v Swansea City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754137,
+          "competition": "Premier League",
+          "match_date": "2016-04-16",
+          "match_week": 34,
+          "fixture": "Everton v Southampton",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754155,
+          "competition": "Premier League",
+          "match_date": "2016-04-16",
+          "match_week": 34,
+          "fixture": "West Bromwich Albion v Watford",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754172,
+          "competition": "Premier League",
+          "match_date": "2016-04-16",
+          "match_week": 34,
+          "fixture": "Norwich City v Sunderland",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754295,
+          "competition": "Premier League",
+          "match_date": "2016-04-16",
+          "match_week": 34,
+          "fixture": "Manchester United v Aston Villa",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754322,
+          "competition": "Premier League",
+          "match_date": "2016-04-16",
+          "match_week": 34,
+          "fixture": "Chelsea v Manchester City",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754009,
+          "competition": "Premier League",
+          "match_date": "2016-04-17",
+          "match_week": 34,
+          "fixture": "Arsenal v Crystal Palace",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754216,
+          "competition": "Premier League",
+          "match_date": "2016-04-17",
+          "match_week": 34,
+          "fixture": "AFC Bournemouth v Liverpool",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754227,
+          "competition": "Premier League",
+          "match_date": "2016-04-17",
+          "match_week": 34,
+          "fixture": "Leicester City v West Ham United",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754187,
+          "competition": "Premier League",
+          "match_date": "2016-04-18",
+          "match_week": 34,
+          "fixture": "Stoke City v Tottenham Hotspur",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3754206,
+          "competition": "Premier League",
+          "match_date": "2016-04-19",
+          "match_week": 27,
+          "fixture": "Newcastle United v Manchester City",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3754294,
+          "competition": "Premier League",
+          "match_date": "2016-04-20",
+          "match_week": 27,
+          "fixture": "Liverpool v Everton",
+          "matchweek_period": "B"
+        }
+      ]
+    },
+    "La Liga": {
+      "first_date": "2015-08-21",
+      "last_date": "2016-05-15",
+      "n_match_dates": 120,
+      "matchweeks": [
+        1,
+        38
+      ],
+      "matches_per_matchweek_min_max": [
+        10,
+        10
+      ],
+      "longest_gap_between_match_dates_days": 13,
+      "longest_gap_from_to": [
+        "2015-11-08",
+        "2015-11-21"
+      ],
+      "n_matchweek_inversion_pairs": 80,
+      "n_matches_in_inversions": 81,
+      "rescheduled_fixtures": [
+        {
+          "match_id": 266815,
+          "competition": "La Liga",
+          "match_date": "2016-02-17",
+          "match_week": 16,
+          "fixture": "Sporting Gij\u00f3n v Barcelona",
+          "deviation_days": 59
+        }
+      ],
+      "matchweek_split_violations": [
+        {
+          "match_id": 3825734,
+          "competition": "La Liga",
+          "match_date": "2016-01-16",
+          "match_week": 20,
+          "fixture": "Real Sociedad v RC Deportivo La Coru\u00f1a",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825733,
+          "competition": "La Liga",
+          "match_date": "2016-01-16",
+          "match_week": 20,
+          "fixture": "Sevilla v M\u00e1laga",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825732,
+          "competition": "La Liga",
+          "match_date": "2016-01-16",
+          "match_week": 20,
+          "fixture": "Celta Vigo v Levante UD",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825735,
+          "competition": "La Liga",
+          "match_date": "2016-01-16",
+          "match_week": 20,
+          "fixture": "Villarreal v Real Betis",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825739,
+          "competition": "La Liga",
+          "match_date": "2016-01-17",
+          "match_week": 20,
+          "fixture": "Real Madrid v Sporting Gij\u00f3n",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825736,
+          "competition": "La Liga",
+          "match_date": "2016-01-17",
+          "match_week": 20,
+          "fixture": "Valencia v Rayo Vallecano",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825738,
+          "competition": "La Liga",
+          "match_date": "2016-01-17",
+          "match_week": 20,
+          "fixture": "Las Palmas v Atl\u00e9tico Madrid",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825737,
+          "competition": "La Liga",
+          "match_date": "2016-01-17",
+          "match_week": 20,
+          "fixture": "Getafe v Espanyol",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 266149,
+          "competition": "La Liga",
+          "match_date": "2016-01-17",
+          "match_week": 20,
+          "fixture": "Barcelona v Athletic Club",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825740,
+          "competition": "La Liga",
+          "match_date": "2016-01-18",
+          "match_week": 20,
+          "fixture": "Eibar v Granada",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825741,
+          "competition": "La Liga",
+          "match_date": "2016-01-22",
+          "match_week": 21,
+          "fixture": "Sporting Gij\u00f3n v Real Sociedad",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825743,
+          "competition": "La Liga",
+          "match_date": "2016-01-23",
+          "match_week": 21,
+          "fixture": "Rayo Vallecano v Celta Vigo",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825744,
+          "competition": "La Liga",
+          "match_date": "2016-01-23",
+          "match_week": 21,
+          "fixture": "Espanyol v Villarreal",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825742,
+          "competition": "La Liga",
+          "match_date": "2016-01-23",
+          "match_week": 21,
+          "fixture": "Granada v Getafe",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 265894,
+          "competition": "La Liga",
+          "match_date": "2016-01-23",
+          "match_week": 21,
+          "fixture": "M\u00e1laga v Barcelona",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825747,
+          "competition": "La Liga",
+          "match_date": "2016-01-24",
+          "match_week": 21,
+          "fixture": "Athletic Club v Eibar",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825748,
+          "competition": "La Liga",
+          "match_date": "2016-01-24",
+          "match_week": 21,
+          "fixture": "Atl\u00e9tico Madrid v Sevilla",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825745,
+          "competition": "La Liga",
+          "match_date": "2016-01-24",
+          "match_week": 21,
+          "fixture": "RC Deportivo La Coru\u00f1a v Valencia",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825746,
+          "competition": "La Liga",
+          "match_date": "2016-01-24",
+          "match_week": 21,
+          "fixture": "Real Betis v Real Madrid",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825749,
+          "competition": "La Liga",
+          "match_date": "2016-01-25",
+          "match_week": 21,
+          "fixture": "Levante UD v Las Palmas",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825750,
+          "competition": "La Liga",
+          "match_date": "2016-01-30",
+          "match_week": 22,
+          "fixture": "Real Sociedad v Real Betis",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825752,
+          "competition": "La Liga",
+          "match_date": "2016-01-30",
+          "match_week": 22,
+          "fixture": "Eibar v M\u00e1laga",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825751,
+          "competition": "La Liga",
+          "match_date": "2016-01-30",
+          "match_week": 22,
+          "fixture": "Getafe v Athletic Club",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825753,
+          "competition": "La Liga",
+          "match_date": "2016-01-30",
+          "match_week": 22,
+          "fixture": "Villarreal v Granada",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 267576,
+          "competition": "La Liga",
+          "match_date": "2016-01-30",
+          "match_week": 22,
+          "fixture": "Barcelona v Atl\u00e9tico Madrid",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825757,
+          "competition": "La Liga",
+          "match_date": "2016-01-31",
+          "match_week": 22,
+          "fixture": "Real Madrid v Espanyol",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825756,
+          "competition": "La Liga",
+          "match_date": "2016-01-31",
+          "match_week": 22,
+          "fixture": "Sevilla v Levante UD",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825755,
+          "competition": "La Liga",
+          "match_date": "2016-01-31",
+          "match_week": 22,
+          "fixture": "Valencia v Sporting Gij\u00f3n",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825754,
+          "competition": "La Liga",
+          "match_date": "2016-01-31",
+          "match_week": 22,
+          "fixture": "Las Palmas v Celta Vigo",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825758,
+          "competition": "La Liga",
+          "match_date": "2016-02-01",
+          "match_week": 22,
+          "fixture": "RC Deportivo La Coru\u00f1a v Rayo Vallecano",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825759,
+          "competition": "La Liga",
+          "match_date": "2016-02-05",
+          "match_week": 23,
+          "fixture": "M\u00e1laga v Getafe",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825760,
+          "competition": "La Liga",
+          "match_date": "2016-02-06",
+          "match_week": 23,
+          "fixture": "Atl\u00e9tico Madrid v Eibar",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825763,
+          "competition": "La Liga",
+          "match_date": "2016-02-06",
+          "match_week": 23,
+          "fixture": "Rayo Vallecano v Las Palmas",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825761,
+          "competition": "La Liga",
+          "match_date": "2016-02-06",
+          "match_week": 23,
+          "fixture": "Athletic Club v Villarreal",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825762,
+          "competition": "La Liga",
+          "match_date": "2016-02-06",
+          "match_week": 23,
+          "fixture": "Sporting Gij\u00f3n v RC Deportivo La Coru\u00f1a",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825765,
+          "competition": "La Liga",
+          "match_date": "2016-02-07",
+          "match_week": 23,
+          "fixture": "Celta Vigo v Sevilla",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825766,
+          "competition": "La Liga",
+          "match_date": "2016-02-07",
+          "match_week": 23,
+          "fixture": "Real Betis v Valencia",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825764,
+          "competition": "La Liga",
+          "match_date": "2016-02-07",
+          "match_week": 23,
+          "fixture": "Granada v Real Madrid",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 266160,
+          "competition": "La Liga",
+          "match_date": "2016-02-07",
+          "match_week": 23,
+          "fixture": "Levante UD v Barcelona",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825767,
+          "competition": "La Liga",
+          "match_date": "2016-02-08",
+          "match_week": 23,
+          "fixture": "Espanyol v Real Sociedad",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825768,
+          "competition": "La Liga",
+          "match_date": "2016-02-12",
+          "match_week": 24,
+          "fixture": "Sporting Gij\u00f3n v Rayo Vallecano",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825769,
+          "competition": "La Liga",
+          "match_date": "2016-02-13",
+          "match_week": 24,
+          "fixture": "Villarreal v M\u00e1laga",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825770,
+          "competition": "La Liga",
+          "match_date": "2016-02-13",
+          "match_week": 24,
+          "fixture": "Real Madrid v Athletic Club",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825772,
+          "competition": "La Liga",
+          "match_date": "2016-02-13",
+          "match_week": 24,
+          "fixture": "Valencia v Espanyol",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825771,
+          "competition": "La Liga",
+          "match_date": "2016-02-13",
+          "match_week": 24,
+          "fixture": "RC Deportivo La Coru\u00f1a v Real Betis",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825773,
+          "competition": "La Liga",
+          "match_date": "2016-02-14",
+          "match_week": 24,
+          "fixture": "Eibar v Levante UD",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825776,
+          "competition": "La Liga",
+          "match_date": "2016-02-14",
+          "match_week": 24,
+          "fixture": "Sevilla v Las Palmas",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825775,
+          "competition": "La Liga",
+          "match_date": "2016-02-14",
+          "match_week": 24,
+          "fixture": "Real Sociedad v Granada",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3825774,
+          "competition": "La Liga",
+          "match_date": "2016-02-14",
+          "match_week": 24,
+          "fixture": "Getafe v Atl\u00e9tico Madrid",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 266254,
+          "competition": "La Liga",
+          "match_date": "2016-02-14",
+          "match_week": 24,
+          "fixture": "Barcelona v Celta Vigo",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 266815,
+          "competition": "La Liga",
+          "match_date": "2016-02-17",
+          "match_week": 16,
+          "fixture": "Sporting Gij\u00f3n v Barcelona",
+          "matchweek_period": "A"
+        }
+      ]
+    },
+    "Serie A": {
+      "first_date": "2015-08-22",
+      "last_date": "2016-05-15",
+      "n_match_dates": 97,
+      "matchweeks": [
+        1,
+        38
+      ],
+      "matches_per_matchweek_min_max": [
+        10,
+        10
+      ],
+      "longest_gap_between_match_dates_days": 16,
+      "longest_gap_from_to": [
+        "2015-12-20",
+        "2016-01-05"
+      ],
+      "n_matchweek_inversion_pairs": 40,
+      "n_matches_in_inversions": 41,
+      "rescheduled_fixtures": [
+        {
+          "match_id": 3879696,
+          "competition": "Serie A",
+          "match_date": "2016-01-20",
+          "match_week": 16,
+          "fixture": "Sassuolo v Torino",
+          "deviation_days": 38
+        }
+      ],
+      "matchweek_split_violations": [
+        {
+          "match_id": 3879688,
+          "competition": "Serie A",
+          "match_date": "2016-01-16",
+          "match_week": 20,
+          "fixture": "Atalanta v Inter Milan",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3879687,
+          "competition": "Serie A",
+          "match_date": "2016-01-16",
+          "match_week": 20,
+          "fixture": "Torino v Frosinone",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3879686,
+          "competition": "Serie A",
+          "match_date": "2016-01-16",
+          "match_week": 20,
+          "fixture": "Napoli v Sassuolo",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3879695,
+          "competition": "Serie A",
+          "match_date": "2016-01-17",
+          "match_week": 20,
+          "fixture": "Genoa v Palermo",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3879694,
+          "competition": "Serie A",
+          "match_date": "2016-01-17",
+          "match_week": 20,
+          "fixture": "Bologna v Lazio",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3879693,
+          "competition": "Serie A",
+          "match_date": "2016-01-17",
+          "match_week": 20,
+          "fixture": "Udinese v Juventus",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3879692,
+          "competition": "Serie A",
+          "match_date": "2016-01-17",
+          "match_week": 20,
+          "fixture": "Chievo v Empoli",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3879691,
+          "competition": "Serie A",
+          "match_date": "2016-01-17",
+          "match_week": 20,
+          "fixture": "AS Roma v Hellas Verona",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3879690,
+          "competition": "Serie A",
+          "match_date": "2016-01-17",
+          "match_week": 20,
+          "fixture": "AC Milan v Fiorentina",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3879689,
+          "competition": "Serie A",
+          "match_date": "2016-01-17",
+          "match_week": 20,
+          "fixture": "Carpi v Sampdoria",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3879696,
+          "competition": "Serie A",
+          "match_date": "2016-01-20",
+          "match_week": 16,
+          "fixture": "Sassuolo v Torino",
+          "matchweek_period": "A"
+        }
+      ]
+    },
+    "Ligue 1": {
+      "first_date": "2015-08-07",
+      "last_date": "2016-05-14",
+      "n_match_dates": 114,
+      "matchweeks": [
+        1,
+        38
+      ],
+      "matches_per_matchweek_min_max": [
+        9,
+        10
+      ],
+      "longest_gap_between_match_dates_days": 19,
+      "longest_gap_from_to": [
+        "2015-12-20",
+        "2016-01-08"
+      ],
+      "n_matchweek_inversion_pairs": 88,
+      "n_matches_in_inversions": 83,
+      "rescheduled_fixtures": [
+        {
+          "match_id": 3829522,
+          "competition": "Ligue 1",
+          "match_date": "2015-11-04",
+          "match_week": 9,
+          "fixture": "OGC Nice v Nantes",
+          "deviation_days": 32
+        },
+        {
+          "match_id": 3901172,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-09",
+          "match_week": 27,
+          "fixture": "Bastia v Nantes",
+          "deviation_days": 18
+        },
+        {
+          "match_id": 3901173,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-09",
+          "match_week": 28,
+          "fixture": "Gaz\u00e9lec Ajaccio v Olympique de Marseille",
+          "deviation_days": 11
+        },
+        {
+          "match_id": 3901253,
+          "competition": "Ligue 1",
+          "match_date": "2016-05-11",
+          "match_week": 35,
+          "fixture": "Bordeaux v Paris Saint-Germain",
+          "deviation_days": 17
+        }
+      ],
+      "matchweek_split_violations": [
+        {
+          "match_id": 3901162,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-04",
+          "match_week": 29,
+          "fixture": "Stade Malherbe Caen v AS Monaco",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3901166,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "Paris Saint-Germain v Montpellier",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3901168,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "Lille v Stade de Reims",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3901167,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "Bastia v Lorient",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3901165,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "Bordeaux v Gaz\u00e9lec Ajaccio",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3901164,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "Angers v Saint-\u00c9tienne",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3901163,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-05",
+          "match_week": 29,
+          "fixture": "OGC Nice v Troyes",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3901169,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-06",
+          "match_week": 29,
+          "fixture": "Olympique de Marseille v Toulouse",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3901170,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-06",
+          "match_week": 29,
+          "fixture": "Rennes v Nantes",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3901171,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-06",
+          "match_week": 29,
+          "fixture": "Lyon v Guingamp",
+          "matchweek_period": "C"
+        },
+        {
+          "match_id": 3901173,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-09",
+          "match_week": 28,
+          "fixture": "Gaz\u00e9lec Ajaccio v Olympique de Marseille",
+          "matchweek_period": "B"
+        },
+        {
+          "match_id": 3901172,
+          "competition": "Ligue 1",
+          "match_date": "2016-03-09",
+          "match_week": 27,
+          "fixture": "Bastia v Nantes",
+          "matchweek_period": "B"
+        }
+      ]
+    },
+    "matches_without_matchweek": [],
+    "matchweek_split_summary": [
+      {
+        "scope": "Premier League",
+        "period": "A",
+        "n_matches": 190,
+        "share": 0.5,
+        "n_dates": 50,
+        "first_date": "2015-08-08",
+        "last_date": "2015-12-30"
+      },
+      {
+        "scope": "Premier League",
+        "period": "B",
+        "n_matches": 90,
+        "share": 0.23684210526315788,
+        "n_dates": 21,
+        "first_date": "2016-01-02",
+        "last_date": "2016-04-20"
+      },
+      {
+        "scope": "Premier League",
+        "period": "C",
+        "n_matches": 100,
+        "share": 0.2631578947368421,
+        "n_dates": 29,
+        "first_date": "2016-03-05",
+        "last_date": "2016-05-17"
+      },
+      {
+        "scope": "La Liga",
+        "period": "A",
+        "n_matches": 190,
+        "share": 0.5,
+        "n_dates": 58,
+        "first_date": "2015-08-21",
+        "last_date": "2016-02-17"
+      },
+      {
+        "scope": "La Liga",
+        "period": "B",
+        "n_matches": 90,
+        "share": 0.23684210526315788,
+        "n_dates": 29,
+        "first_date": "2016-01-16",
+        "last_date": "2016-03-07"
+      },
+      {
+        "scope": "La Liga",
+        "period": "C",
+        "n_matches": 100,
+        "share": 0.2631578947368421,
+        "n_dates": 33,
+        "first_date": "2016-03-11",
+        "last_date": "2016-05-15"
+      },
+      {
+        "scope": "Serie A",
+        "period": "A",
+        "n_matches": 190,
+        "share": 0.5,
+        "n_dates": 47,
+        "first_date": "2015-08-22",
+        "last_date": "2016-01-20"
+      },
+      {
+        "scope": "Serie A",
+        "period": "B",
+        "n_matches": 90,
+        "share": 0.23684210526315788,
+        "n_dates": 24,
+        "first_date": "2016-01-16",
+        "last_date": "2016-03-06"
+      },
+      {
+        "scope": "Serie A",
+        "period": "C",
+        "n_matches": 100,
+        "share": 0.2631578947368421,
+        "n_dates": 26,
+        "first_date": "2016-03-11",
+        "last_date": "2016-05-15"
+      },
+      {
+        "scope": "Ligue 1",
+        "period": "A",
+        "n_matches": 189,
+        "share": 0.5013262599469496,
+        "n_dates": 59,
+        "first_date": "2015-08-07",
+        "last_date": "2015-12-20"
+      },
+      {
+        "scope": "Ligue 1",
+        "period": "B",
+        "n_matches": 89,
+        "share": 0.23607427055702918,
+        "n_dates": 27,
+        "first_date": "2016-01-08",
+        "last_date": "2016-03-09"
+      },
+      {
+        "scope": "Ligue 1",
+        "period": "C",
+        "n_matches": 99,
+        "share": 0.2625994694960212,
+        "n_dates": 28,
+        "first_date": "2016-03-04",
+        "last_date": "2016-05-14"
+      },
+      {
+        "scope": "Pooled",
+        "period": "A",
+        "n_matches": 759,
+        "share": 0.5003295978905735,
+        "n_dates": 89,
+        "first_date": "2015-08-07",
+        "last_date": "2016-02-17"
+      },
+      {
+        "scope": "Pooled",
+        "period": "B",
+        "n_matches": 359,
+        "share": 0.23665128543177325,
+        "n_dates": 48,
+        "first_date": "2016-01-02",
+        "last_date": "2016-04-20"
+      },
+      {
+        "scope": "Pooled",
+        "period": "C",
+        "n_matches": 399,
+        "share": 0.26301911667765326,
+        "n_dates": 43,
+        "first_date": "2016-03-04",
+        "last_date": "2016-05-17"
+      }
+    ]
+  },
+  "partition": {
+    "status": "CANDIDATE (not frozen; pending researcher review)",
+    "written": true,
+    "targets": [
+      0.5,
+      0.75
+    ],
+    "cutoffs": [
+      "2016-01-09",
+      "2016-03-11"
+    ],
+    "cumulative_share_A": 0.5023071852340145,
+    "cumulative_share_AB": 0.7508239947264338,
+    "deviation_pp_A": 0.23071852340145194,
+    "deviation_pp_AB": 0.08239947264337966,
+    "excluded_competitions_have_no_influence": true,
+    "verification_problems": [],
+    "blocking_integrity_problems": [],
+    "summary": [
+      {
+        "scope": "Premier League",
+        "period": "A",
+        "n_matches": 200,
+        "share": 0.5263157894736842,
+        "n_dates": 52,
+        "first_date": "2015-08-08",
+        "last_date": "2016-01-03"
+      },
+      {
+        "scope": "Premier League",
+        "period": "B",
+        "n_matches": 88,
+        "share": 0.23157894736842105,
+        "n_dates": 19,
+        "first_date": "2016-01-12",
+        "last_date": "2016-03-06"
+      },
+      {
+        "scope": "Premier League",
+        "period": "C",
+        "n_matches": 92,
+        "share": 0.24210526315789474,
+        "n_dates": 28,
+        "first_date": "2016-03-12",
+        "last_date": "2016-05-17"
+      },
+      {
+        "scope": "La Liga",
+        "period": "A",
+        "n_matches": 184,
+        "share": 0.4842105263157895,
+        "n_dates": 56,
+        "first_date": "2015-08-21",
+        "last_date": "2016-01-09"
+      },
+      {
+        "scope": "La Liga",
+        "period": "B",
+        "n_matches": 97,
+        "share": 0.25526315789473686,
+        "n_dates": 32,
+        "first_date": "2016-01-10",
+        "last_date": "2016-03-11"
+      },
+      {
+        "scope": "La Liga",
+        "period": "C",
+        "n_matches": 99,
+        "share": 0.26052631578947366,
+        "n_dates": 32,
+        "first_date": "2016-03-12",
+        "last_date": "2016-05-15"
+      },
+      {
+        "scope": "Serie A",
+        "period": "A",
+        "n_matches": 182,
+        "share": 0.4789473684210526,
+        "n_dates": 45,
+        "first_date": "2015-08-22",
+        "last_date": "2016-01-09"
+      },
+      {
+        "scope": "Serie A",
+        "period": "B",
+        "n_matches": 99,
+        "share": 0.26052631578947366,
+        "n_dates": 27,
+        "first_date": "2016-01-10",
+        "last_date": "2016-03-11"
+      },
+      {
+        "scope": "Serie A",
+        "period": "C",
+        "n_matches": 99,
+        "share": 0.26052631578947366,
+        "n_dates": 25,
+        "first_date": "2016-03-12",
+        "last_date": "2016-05-15"
+      },
+      {
+        "scope": "Ligue 1",
+        "period": "A",
+        "n_matches": 196,
+        "share": 0.519893899204244,
+        "n_dates": 61,
+        "first_date": "2015-08-07",
+        "last_date": "2016-01-09"
+      },
+      {
+        "scope": "Ligue 1",
+        "period": "B",
+        "n_matches": 93,
+        "share": 0.246684350132626,
+        "n_dates": 29,
+        "first_date": "2016-01-10",
+        "last_date": "2016-03-11"
+      },
+      {
+        "scope": "Ligue 1",
+        "period": "C",
+        "n_matches": 88,
+        "share": 0.23342175066312998,
+        "n_dates": 24,
+        "first_date": "2016-03-12",
+        "last_date": "2016-05-14"
+      },
+      {
+        "scope": "Pooled",
+        "period": "A",
+        "n_matches": 762,
+        "share": 0.5023071852340145,
+        "n_dates": 87,
+        "first_date": "2015-08-07",
+        "last_date": "2016-01-09"
+      },
+      {
+        "scope": "Pooled",
+        "period": "B",
+        "n_matches": 377,
+        "share": 0.24851680949241925,
+        "n_dates": 45,
+        "first_date": "2016-01-10",
+        "last_date": "2016-03-11"
+      },
+      {
+        "scope": "Pooled",
+        "period": "C",
+        "n_matches": 378,
+        "share": 0.24917600527356626,
+        "n_dates": 39,
+        "first_date": "2016-03-12",
+        "last_date": "2016-05-17"
+      }
+    ]
+  }
+}

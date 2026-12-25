@@ -1,0 +1,6 @@
+# Test configuration only. The package is not installed: pytest adds
+# src/ to the import path, so no `pip install -e .` is needed.
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"

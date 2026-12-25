@@ -53,6 +53,9 @@ venv/
 .claude/settings.local.json
 *.tmp
 *.bak
+*.db
+*.sqlite
+*.sqlite3
 ~$*
 Thumbs.db
 desktop.ini

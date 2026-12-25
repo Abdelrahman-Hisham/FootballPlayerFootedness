@@ -75,6 +75,11 @@ Before implementing a new research component:
   and must not be used as active instructions.
 - Phase 0 plan: `docs/phase0_plan.md`.
 - Decision record: `docs/decision_log.md`.
+- Software design notes: `docs/software_design.md`. Update it
+  (briefly: problem, solution, motivation, alternatives,
+  trade-offs) when an engineering decision with lasting
+  consequences is introduced; do not duplicate the research
+  design or the decision log there.
 
 ## Current Scope
 
